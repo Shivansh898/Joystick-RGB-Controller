@@ -8,7 +8,10 @@ Description Of Project:
 
 This project consists of a Raspberry Pi 5 which I have connected a joystick, wires, RGB LED, ADC and far too many jumper wires. When the user moves the joystick arrow up, down, left or right, a certain color can be seen on the RGB LED. Furthermore, I have also went beyond and created a small website to display colors there. Instead of me saying this, it would be far better to see this short youtube video, if possible please can you subscribe!
 YouTube Link: https://www.youtube.com/watch?v=zy9TBYqro88
-Images:
+
+Images: 
+<img width="2048" height="1536" alt="IMG_4756" src="https://github.com/user-attachments/assets/93422d93-c5ff-48a1-9ac8-f13ae12fc0bd" />
+<img width="2048" height="1536" alt="IMG_4755" src="https://github.com/user-attachments/assets/0cc5ec0e-2ce3-4470-9886-56b94e804dd0" />
 
 # October 10: Initial hardware setup
 
