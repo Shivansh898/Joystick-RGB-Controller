@@ -13,6 +13,10 @@ Images:
 <img width="2048" height="1536" alt="IMG_4756" src="https://github.com/user-attachments/assets/93422d93-c5ff-48a1-9ac8-f13ae12fc0bd" />
 <img width="2048" height="1536" alt="IMG_4755" src="https://github.com/user-attachments/assets/0cc5ec0e-2ce3-4470-9886-56b94e804dd0" />
 
+Wiring Diagram:
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/8bb708b1-d869-42db-a356-f398ab14a7f8" />
+
+
 # October 10: Initial hardware setup
 
 Today I connected the joystick and RGB LED to the Raspberry Pi using a breadboard and jumper wires.
