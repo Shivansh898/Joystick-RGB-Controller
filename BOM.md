@@ -15,3 +15,31 @@
 | 20 | Male-to-Male Jumper Wires | Electrical connection wires used to connect the GPIO breakout board, ADC module, joystick module, LED, and power rails. |
 | 1 | Raspberry Pi Power Supply | Regulated 5 V power source used to power the Raspberry Pi and connected circuitry. |
 | 1 | MicroSD Card | Storage device containing the Raspberry Pi operating system, project files, and application code. |
+
+
+## Bill of Materials (BOM)
+
+The following table lists the main hardware components used in the Joystick RGB Controller prototype. Prices are indicative UK retail prices checked in December 2026. Delivery costs are excluded.
+
+| Component | Quantity | Unit price | Supplier |
+|---|---:|---:|---|
+| Raspberry Pi 5 | 1 | £43.20 | [Hossam UK](https://www.hossam-uk.com/) |
+| ADS7830 8-bit ADC module | 1 | £5.80 | [The Pi Hut](https://thepihut.com/products/adafruit-ads7830-8-channel-8-bit-adc-with-i2c-stemma-qt-qwiic) |
+| KY-023 dual-axis joystick | 1 | £3.99 | [Makers Hut](https://makers-hut.com/product/dual-axis-xy-joystick-module-ps2-joystick-control-lever-sensor-for-arduino-ky-023/) |
+| RGB LED (common anode) | 1 | £3.92 | [The Saber Armory](https://thesaberarmory.com/products/5mm-diffused-rgb-common-anode-led) |
+| 220Ω resistors | 3 | Existing kit | Freenove kit |
+| Solderless breadboard | 1 | Existing kit | Freenove kit |
+| Jumper wires | As required | Existing kit | Freenove kit |
+| GPIO extension board and ribbon cable | 1 | Existing kit | Freenove kit |
+
+### Estimated component cost
+
+- Individually priced components: approximately £56.91.
+- Additional components: supplied from the existing Freenove kit.
+- Total excludes delivery and any existing kit costs.
+
+**Notes:**
+- The Raspberry Pi 5 is listed for reference and is existing project hardware, not a new purchase.
+- The ADC used in this project is the ADS7830, not the MCP3008.
+- Resistors and prototyping accessories are reused from the Freenove kit.
+- Prices may change and should be checked before purchasing.
