@@ -1,18 +1,14 @@
-Raspberry Pi 5,1
-Joystick Module,1
-RGB LED,1
-Resistor,3
-Breadboard,1
-Jumper Wires,10
 
-Raspberry Pi 5,1
-Raspberry Pi GPIO Extension Board,1
-40-Pin Ribbon Cable,1
-Solderless Breadboard,1
-Analog Joystick Module,1
-ADC Module (MCP3008),1
-RGB LED,1
-220 Ω Resistors,3
-Male-to-Male Jumper Wires,20
-Raspberry Pi Power Supply,1
-MicroSD Card,1
+Item,Quantity,Unit Cost (£),Total Cost (£),Supplier,Amazon Link
+Raspberry Pi 5,1,50.00,50.00,Amazon UK,https://www.amazon.co.uk/s?k=raspberry+pi+5
+GPIO Extension Board,1,4.50,4.50,Amazon UK,https://www.amazon.co.uk/s?k=raspberry+pi+gpio+extension+board
+40-Pin Ribbon Cable,1,3.00,3.00,Amazon UK,https://www.amazon.co.uk/s?k=40+pin+ribbon+cable
+Solderless Breadboard,1,4.00,4.00,Amazon UK,https://www.amazon.co.uk/s?k=solderless+breadboard
+Analogue Joystick Module,1,3.00,3.00,Amazon UK,https://www.amazon.co.uk/s?k=analogue+joystick+module
+MCP3008 ADC Module,1,4.50,4.50,Amazon UK,https://www.amazon.co.uk/s?k=MCP3008+ADC
+RGB LED,1,1.50,1.50,Amazon UK,https://www.amazon.co.uk/s?k=RGB+LED
+220 Ohm Resistors,3,0.10,0.30,Amazon UK,https://www.amazon.co.uk/s?k=220+ohm+resistors
+Male-to-Male Jumper Wires,20,0.15,3.00,Amazon UK,https://www.amazon.co.uk/s?k=male+to+male+jumper+wires
+Raspberry Pi 5 Power Supply 27W,1,12.00,12.00,Amazon UK,https://www.amazon.co.uk/s?k=raspberry+pi+5+27w+power+supply
+32GB microSD Card,1,7.00,7.00,Amazon UK,https://www.amazon.co.uk/s?k=32gb+micro+sd+card
+TOTAL,, ,92.30,,
