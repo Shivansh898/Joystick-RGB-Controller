@@ -14,8 +14,12 @@ Images:
 <img width="2048" height="1536" alt="IMG_4755" src="https://github.com/user-attachments/assets/0cc5ec0e-2ce3-4470-9886-56b94e804dd0" />
 
 Wiring Diagram:
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/8bb708b1-d869-42db-a356-f398ab14a7f8" />
+When creating this project, I used the FREENOVE Manual wiring diagram.
+For increased accuracy, I would think it's right to use what I used to create this project.
 
+<img width="901" height="556" alt="image" src="https://github.com/user-attachments/assets/25e39877-7ded-4a07-8cd8-5fe586cebf3c" />
+
+<img width="918" height="415" alt="image" src="https://github.com/user-attachments/assets/d11b8415-0715-4cbf-905a-994cae27c457" />
 
 # October 10: Initial hardware setup
 
