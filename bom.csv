@@ -1,14 +1,13 @@
-
-Item,Quantity,Unit Cost (£),Total Cost (£),Supplier,Amazon Link
-Raspberry Pi 5,1,50.00,50.00,Amazon UK,https://www.amazon.co.uk/s?k=raspberry+pi+5
-GPIO Extension Board,1,4.50,4.50,Amazon UK,https://www.amazon.co.uk/s?k=raspberry+pi+gpio+extension+board
-40-Pin Ribbon Cable,1,3.00,3.00,Amazon UK,https://www.amazon.co.uk/s?k=40+pin+ribbon+cable
-Solderless Breadboard,1,4.00,4.00,Amazon UK,https://www.amazon.co.uk/s?k=solderless+breadboard
-Analogue Joystick Module,1,3.00,3.00,Amazon UK,https://www.amazon.co.uk/s?k=analogue+joystick+module
-MCP3008 ADC Module,1,4.50,4.50,Amazon UK,https://www.amazon.co.uk/s?k=MCP3008+ADC
-RGB LED,1,1.50,1.50,Amazon UK,https://www.amazon.co.uk/s?k=RGB+LED
-220 Ohm Resistors,3,0.10,0.30,Amazon UK,https://www.amazon.co.uk/s?k=220+ohm+resistors
-Male-to-Male Jumper Wires,20,0.15,3.00,Amazon UK,https://www.amazon.co.uk/s?k=male+to+male+jumper+wires
-Raspberry Pi 5 Power Supply 27W,1,12.00,12.00,Amazon UK,https://www.amazon.co.uk/s?k=raspberry+pi+5+27w+power+supply
-32GB microSD Card,1,7.00,7.00,Amazon UK,https://www.amazon.co.uk/s?k=32gb+micro+sd+card
-TOTAL,, ,92.30,,
+Item,Quantity,Unit Cost ($),Total Cost ($),Supplier,Amazon Link
+Raspberry Pi 5,1,63.93,63.93,Amazon US,https://www.amazon.com/s?k=raspberry+pi+5
+GPIO Extension Board,1,5.75,5.75,Amazon US,https://www.amazon.com/s?k=raspberry+pi+gpio+extension+board
+40-Pin Ribbon Cable,1,3.84,3.84,Amazon US,https://www.amazon.com/s?k=40+pin+gpio+ribbon+cable
+Solderless Breadboard,1,5.11,5.11,Amazon US,https://www.amazon.com/s?k=solderless+breadboard
+Analogue Joystick Module,1,3.84,3.84,Amazon US,https://www.amazon.com/s?k=analog+joystick+module
+MCP3008 ADC Module,1,5.75,5.75,Amazon US,https://www.amazon.com/s?k=MCP3008+ADC+module
+RGB LED,1,1.92,1.92,Amazon US,https://www.amazon.com/s?k=RGB+LED+common+cathode
+220 Ohm Resistors,3,0.13,0.38,Amazon US,https://www.amazon.com/s?k=220+ohm+resistors
+Male-to-Male Jumper Wires,20,0.19,3.84,Amazon US,https://www.amazon.com/s?k=male+to+male+jumper+wires
+Raspberry Pi 5 Power Supply 27W,1,15.34,15.34,Amazon US,https://www.amazon.com/s?k=raspberry+pi+5+27w+power+supply
+32GB microSD Card,1,8.95,8.95,Amazon US,https://www.amazon.com/s?k=32gb+micro+sd+card
+TOTAL,,,118.66,,
